@@ -1,4 +1,4 @@
-﻿filename,category,origin,width,height
+filename,category,origin,width,height
 src151_01.png,Tops,"source 151, component 1",298,364
 src151_02_left.png,Tops,"source 151, split component 2",290,351
 src151_02_right.png,Tops,"source 151, split component 2",300,319
@@ -390,3 +390,62 @@ src200_top_05.png,Bottoms,"source 200, isolated top-row garment 5",331,480
 src200_top_06.png,Tops,"source 200, isolated top-row garment 6",445,475
 src200_top_07.png,Tops,"source 200, isolated top-row garment 7",323,416
 src200_top_08.png,Bottoms,"source 200, isolated top-row garment 8",329,443
+src201_01.png,Dresses,"source 201, dress 1",672,1434
+src202_01.png,Dresses,"source 202, dress 1",811,1402
+src203_01.png,Dresses,"source 203, dress 1",348,419
+src203_02.png,Dresses,"source 203, dress 2",365,450
+src203_03.png,Dresses,"source 203, dress 3",390,535
+src203_04.png,Dresses,"source 203, dress 4",384,536
+src203_05.png,Dresses,"source 203, dress 5",400,508
+src203_06.png,Dresses,"source 203, dress 6",453,506
+src204_01.png,Dresses,"source 204, dress 1",285,551
+src204_02.png,Dresses,"source 204, dress 2",261,559
+src204_03.png,Dresses,"source 204, dress 3",214,520
+src204_04.png,Dresses,"source 204, dress 4",229,527
+src204_05.png,Dresses,"source 204, dress 5",347,533
+src204_06.png,Dresses,"source 204, dress 6",243,537
+src204_07.png,Dresses,"source 204, dress 7",229,546
+src204_08.png,Dresses,"source 204, dress 8",315,547
+src204_09.png,Dresses,"source 204, dress 9",231,544
+src205_01.png,Dresses,"source 205, dress 1",343,471
+src205_02.png,Dresses,"source 205, dress 2",215,480
+src205_03.png,Dresses,"source 205, dress 3",413,436
+src205_04.png,Dresses,"source 205, dress 4",360,432
+src205_05.png,Dresses,"source 205, dress 5",334,435
+src205_06.png,Dresses,"source 205, dress 6",350,450
+src205_07.png,Dresses,"source 205, dress 7",297,454
+src205_08.png,Dresses,"source 205, dress 8",357,405
+src205_09.png,Dresses,"source 205, dress 9",348,416
+src206_01.png,Dresses,"source 206, dress 1",288,459
+src206_02.png,Dresses,"source 206, dress 2",276,456
+src206_03.png,Dresses,"source 206, dress 3",332,463
+src206_04.png,Dresses,"source 206, dress 4",245,469
+src206_05.png,Dresses,"source 206, dress 5",355,454
+src206_06.png,Dresses,"source 206, dress 6",353,454
+src206_07.png,Dresses,"source 206, dress 7",351,461
+src206_08.png,Dresses,"source 206, dress 8",388,468
+src206_09.png,Dresses,"source 206, dress 9",335,463
+src207_01.png,Dresses,"source 207, dress 1",318,422
+src207_02.png,Dresses,"source 207, dress 2",372,409
+src207_03.png,Dresses,"source 207, dress 3",367,405
+src207_04.png,Dresses,"source 207, dress 4",366,424
+src207_05.png,Dresses,"source 207, dress 5",359,411
+src207_06.png,Dresses,"source 207, dress 6",365,426
+src207_07.png,Dresses,"source 207, dress 7",336,326
+src207_08.png,Dresses,"source 207, dress 8",378,411
+src207_09.png,Dresses,"source 207, dress 9",364,432
+src208_01.png,Dresses,"source 208, dress 1",1067,1385
+src209_01.png,Dresses,"source 209, dress 1",296,641
+src209_02.png,Dresses,"source 209, dress 2",301,653
+src209_03.png,Dresses,"source 209, dress 3",302,649
+src209_04.png,Dresses,"source 209, dress 4",289,673
+src210_01.png,Dresses,"source 210, dress 1",603,860
+src210_02.png,Dresses,"source 210, dress 2",560,857
+src211_01.png,Dresses,"source 211, dress 1",922,1308
+src212_01.png,Dresses,"source 212, dress 1",365,524
+src212_02.png,Dresses,"source 212, dress 2",382,506
+src212_03.png,Dresses,"source 212, dress 3",357,498
+src212_04.png,Dresses,"source 212, dress 4",409,503
+src212_05.png,Dresses,"source 212, dress 5",300,571
+src212_06.png,Dresses,"source 212, dress 6",299,541
+src213_01.png,Dresses,"source 213, dress 1",782,1337
