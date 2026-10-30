@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF8F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar_homes"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="#FAF8F5"
+            app:menu="@menu/homes_top_menu"
+            app:title="My Closets"
+            app:titleTextAppearance="@style/SolidTitleTextAppearance" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_homes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="8dp"
+            android:paddingTop="8dp"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            app:spanCount="2"
+            tools:itemCount="4"
+            tools:listitem="@layout/item_home" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_empty_homes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="@string/empty_homes_message"
+        android:textAlignment="center"
+        android:textColor="#757575"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+</FrameLayout>

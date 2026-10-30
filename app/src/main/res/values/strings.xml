@@ -1,3 +1,28 @@
 <resources>
     <string name="app_name">ClosetCanvas</string>
+    <string name="label_closet_name">Closet Name</string>
+    <string name="placeholder_closet_name">e.g. Sydney Apartment</string>
+    <string name="empty_homes_message">No closets yet.\nTap \'+\' at the top to set up a new home.</string>
+    <string name="add_item_title">Add Item</string>
+    <string name="label_item_name">Item Name</string>
+    <string name="hint_item_name">e.g. Beige Shirt</string>
+    <string name="label_category">Category</string>
+    <string name="hint_select_category">Select category</string>
+    <string name="btn_save_item">Save Item</string>
+    <string name="add_to_style">Add to Style</string>
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="confirm_cross_closet_title">Different Closet Warning</string>
+    <string name="confirm_cross_closet_msg">This item is from a different home closet. Are you sure you want to add it to this style?</string>
+    <string name="save_outfit_title">Save Outfit</string>
+    <string name="label_outfit_name">Outfit Name</string>
+    <string name="hint_outfit_name">e.g. Monday University</string>
+    <string name="label_occasion">Occasion</string>
+    <string name="label_note_optional">Note (optional)</string>
+    <string name="hint_note">Comfy and clean for lectures.</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="add_custom_occasion">+ Add New</string>
+    <string name="extracting_clothes">Extracting clothes…</string>
+    <string name="cutout_on">✨ Cutout ON</string>
+    <string name="cutout_off">Original</string>
 </resources>

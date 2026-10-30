@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ClosetCanvas">
         <activity
-            android:name=".MainActivity"
+            android:name=".ui.main.MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -21,6 +21,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".ui.homes.ClosetDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.items.AddItemActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.items.ItemDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.outfits.OutfitDetailActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
