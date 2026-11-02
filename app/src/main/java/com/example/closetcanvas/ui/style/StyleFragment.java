@@ -221,15 +221,10 @@ public class StyleFragment extends Fragment {
 
         // Render Wardrobe list
         if (!styleManager.isInitialized()) {
-            repository.getAllClothingItems(allItems -> {
-                styleManager.initWardrobeItems(allItems);
-                List<ClothingItem> wardrobeItems = styleManager.getStyledWardrobeItems();
-                wardrobeAdapter.setItems(wardrobeItems, canvasItems);
-            });
-        } else {
-            List<ClothingItem> wardrobeItems = styleManager.getStyledWardrobeItems();
-            wardrobeAdapter.setItems(wardrobeItems, canvasItems);
+            styleManager.initWardrobeItems(new ArrayList<>());
         }
+        List<ClothingItem> wardrobeItems = styleManager.getStyledWardrobeItems();
+        wardrobeAdapter.setItems(wardrobeItems, canvasItems);
     }
 
     private void renderSlot(ClothingItem item, ImageView iv, TextView tvPlaceholder, View btnRemove, String defaultLabel) {
